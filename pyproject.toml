@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "callcenter"
+version = "1.0.0"
+description = "Predict which customers a call center should contact to close a sale"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "matplotlib", "seaborn", "missingno"]
+dev = ["pytest"]
+
+[project.scripts]
+callcenter-evaluate = "callcenter.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

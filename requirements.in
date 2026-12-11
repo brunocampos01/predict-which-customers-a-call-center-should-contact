@@ -1,0 +1,11 @@
+# Top-level dependencies (keep in sync with pyproject.toml).
+# Regenerate the hash-pinned lock file with:
+#   uv pip compile --universal --generate-hashes --python-version 3.11 requirements.in -o requirements.txt
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib
+seaborn
+missingno
+jupyter
+pytest
